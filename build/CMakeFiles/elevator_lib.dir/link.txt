@@ -1,0 +1,2 @@
+/usr/bin/ar qc libelevator_lib.a CMakeFiles/elevator_lib.dir/src/Building.cpp.o CMakeFiles/elevator_lib.dir/src/Elevator.cpp.o CMakeFiles/elevator_lib.dir/src/Dispatcher.cpp.o CMakeFiles/elevator_lib.dir/src/ConsoleView.cpp.o CMakeFiles/elevator_lib.dir/src/Logger.cpp.o CMakeFiles/elevator_lib.dir/src/Strategy.cpp.o
+/usr/bin/ranlib libelevator_lib.a

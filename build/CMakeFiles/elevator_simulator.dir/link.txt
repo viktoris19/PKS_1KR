@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/elevator_simulator.dir/src/main.cpp.o -o elevator_simulator  libelevator_lib.a
